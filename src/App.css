@@ -1,0 +1,243 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  min-height: 100vh;
+  min-width: 320px;
+  margin: 0;
+}
+
+.App {
+  text-align: center;
+}
+
+.weather-card {
+  background: white;
+  width: 450px;
+  margin: 80px auto;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+}
+
+.weather-card {
+  background: white;
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  min-width: 0;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.weather-details {
+  background: #eff6ff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.weather-details h2 {
+  color: #1e3a8a;
+  margin-bottom: 15px;
+}
+
+.weather-details h3 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.weather-details p {
+  font-size: 16px;
+  margin: 12px 0;
+  color: #334155;
+}
+
+@media (max-width: 500px) {
+  .weather-card {
+    width: 90%;
+    margin: 40px auto;
+    padding: 20px;
+  }
+}
+
+/* ===== PROFESSIONAL WEATHER DASHBOARD ===== */
+
+/* Main dashboard */
+.weather-card {
+  max-width: 1100px;
+  width: 92%;
+  margin: 35px auto;
+  padding: 40px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 15px 45px rgba(15, 23, 42, 0.15);
+  transition: box-shadow 0.3s ease;
+}
+
+/* Dashboard heading */
+.weather-card h1 {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #173b70;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Background */
+body {
+  background: linear-gradient(135deg, #dbeafe, #bfdbfe, #e0f2fe);
+  background-attachment: fixed;
+}
+
+/* Search form */
+.weather-card form {
+  gap: 12px;
+  align-items: center;
+  margin: 25px 0;
+}
+
+/* Search input */
+.weather-card input {
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.weather-card input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+/* Buttons */
+.weather-card button {
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.weather-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(37, 99, 235, 0.2);
+}
+
+/* Section headings */
+.weather-card h3 {
+  color: #1e3a8a;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* Weather cards */
+.weather-card .MuiCard-root {
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+/* Weather detail cards */
+.weather-card .MuiCard-root .MuiCardContent-root {
+  padding: 22px;
+}
+
+/* Forecast cards */
+.weather-card .MuiGrid-root .MuiCard-root {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.weather-card .MuiGrid-root .MuiCard-root:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+}
+
+/* Last updated text */
+.weather-card > p {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .weather-card {
+    width: 95%;
+    margin: 15px auto;
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+  .weather-card h1 {
+    font-size: 27px;
+  }
+
+  .weather-card form {
+    flex-wrap: wrap;
+  }
+
+  .weather-card input {
+    width: 100%;
+  }
+}
+#root {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px;
+  box-sizing: border-box;
+}
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+  .weather-card {
+    width: 95%;
+    margin: 10px auto;
+    padding: 15px;
+    box-sizing: border-box;
+  }
+
+  .weather-card h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .weather-card button {
+    max-width: 100%;
+  }
+}
