@@ -98,11 +98,20 @@ npm run build
 
 ## Screenshots
 
-Add screenshots of your application here.
+
+### Home Page
+![Weather App Home](screenshots/home.png)
+
+### 5-Day Weather Forecast
+![Weather Forecast](screenshots/forecast.png)
+
+### City Autocomplete
+![City Search](screenshots/search.png)
+
 
 ## Live Demo
 
-[Add your deployed application URL]
+[Weather Application](https://weather-o2tv46l7a-weather-app-fdb2.vercel.app/)
 
 ## Author
 
