@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 
 import SearchBox from "./components/SearchBox";
-import ButtonTest from "./components/ButtonTest";
+
 import InfoBox from "./components/InfoBox";
 import ForecastBox from "./components/ForecastBox";
 
@@ -168,7 +168,7 @@ function App() {
     <div className="weather-card">
       <h1>Weather Application</h1>
 
-      <ButtonTest />
+      
 
       <SearchBox onSearch={handleSearch} />
       <button
