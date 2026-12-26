@@ -1,12 +1,9 @@
-import { City, State } from "country-state-city";
-
 const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 
 const BASE_URL = "https://api.openweathermap.org/data/2.5/weather";
 const FORECAST_URL = "https://api.openweathermap.org/data/2.5/forecast";
 
 // Get Indian cities from the dataset
-const indianCities = City.getCitiesOfCountry("IN") || [];
 
 // Get Weather Information
 export const getWeather = async (city) => {
@@ -64,6 +61,8 @@ export const getWeather = async (city) => {
 // Get City Suggestions - Whole India
 export const getCitySuggestions = async (searchText) => {
   try {
+    const { City, State } = await import("country-state-city");
+    const indianCities = City.getCitiesOfCountry("IN") || [];
     const searchValue = searchText.trim().toLowerCase();
 
     if (searchValue.length < 1) {
